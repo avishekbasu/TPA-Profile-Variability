@@ -42,7 +42,7 @@ obsinfo_files/J1830-1059.obsinfo.txt
 Run the example:
 
 ```bash
-python example_J1830-1059.py
+python profilevaribility_panalysis.py
 ```
 
 Or use the functions directly:
