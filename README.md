@@ -12,7 +12,7 @@ These scripts load the folded, aligned and stacked MeerKAT Thousand-Pulsar-Array
 | File | Description |
 |---|---|
 | `profilevaribility_plib.py` | Library of helper functions (`LoadStack`, `ResampleStack`, `get_diffmap`) |
-| `example_J1830-1059.py` | Worked example for PSR J1830−1059 |
+| `profilevaribility_panalysis.py` | Worked example for PSR J1830−1059 |
 | `requirements.txt` | Python dependencies |
 
 ## Installation
